@@ -1,92 +1,80 @@
-# Bijo George
+# Hi, I'm Bijo George 👋
 
-Frontend Developer focused on building clean, responsive, and high-quality web interfaces.
+Business Analyst | MCA Graduate | Former Frontend Developer
 
-Currently pursuing MCA and actively working on modern JavaScript applications with a strong focus on UI, performance, and real-world usability.
+I enjoy solving business problems by combining analytical thinking with technology. With professional software development experience and hands-on Business Analysis projects, I bridge the gap between business requirements and technical implementation.
 
----
+## 💼 What I Do
 
-## ⚡ What I Do
+- Analyze business problems and identify improvement opportunities
+- Gather and document business requirements
+- Create Business Requirements Documents (BRD)
+- Prepare Stakeholder Analysis, Process Maps, and User Stories
+- Perform data analysis using Microsoft Excel, Pivot Tables, and Pivot Charts
+- Build business cases and ROI models to support decision-making
+- Collaborate effectively with technical teams using my software development background
 
-* Build responsive web apps using **React.js, JavaScript, HTML, CSS**
-* Convert **Figma designs into pixel-perfect interfaces**
-* Work with **REST APIs, async flows, and dynamic UI**
-* Focus on **clean architecture and maintainable code**
+## 🛠 Business Analysis Skills
 
----
+- Business Analysis
+- Requirement Gathering
+- Business Requirements Document (BRD)
+- Stakeholder Analysis
+- Process Mapping
+- User Stories
+- Acceptance Criteria
+- Data Analysis
+- Microsoft Excel
+- Pivot Tables & Pivot Charts
+- SQL (Learning)
+- Agile & SDLC
 
-## 🛠 Tech Stack
+## 💻 Technical Skills
 
-**Frontend**
-
-* React.js
-* JavaScript (ES6+)
-* HTML5, CSS3
-
-**Styling & UI**
-
-* Tailwind CSS
-* Responsive Design
-* UI/UX Principles
-
-**Backend & Tools**
-
-* Node.js
-* Firebase / Supabase
-* Git & GitHub
-
----
+- JavaScript
+- React.js
+- HTML
+- CSS
+- Node.js
+- REST APIs
+- Git & GitHub
 
 ## 🚀 Featured Projects
 
-### 🔹 Kanban Board
+### 📊 WhatsApp Premium – Feature Adoption Business Analysis
 
-A drag-and-drop task management system inspired by Trello.
+An end-to-end Business Analysis case study for improving WhatsApp Premium adoption and reducing customer churn.
 
-* Built with Vanilla JavaScript (no frameworks)
-* Uses localStorage for persistence
-* Implements real-world drag-and-drop logic
+**Deliverables:**
+- Business Requirements Document (BRD)
+- Stakeholder Memo
+- Process Mapping
+- User Stories
+- Excel Data Analysis
+- Pivot Tables & Charts
+- ROI Model
+- Business Case
 
-👉 Key Learning: Data should drive UI, not the DOM
+### 💬 Full Stack Real-Time Chat Application
 
----
+Developed a full-stack chat application featuring user authentication, real-time messaging, responsive design, and REST API integration while focusing on usability and software architecture.
 
-### 🔹 CineVerse – Movie Discovery App
+## 🎯 Current Focus
 
-A movie browsing app using TMDB API.
-
-* Search, trending movies, genre filters
-* Watchlist with persistent storage
-* Clean modular architecture (api.js, app.js, storage.js)
-
-👉 Key Learning: Separation of concerns + async flow handling
-
----
-
-## 💼 Experience
-
-**Frontend Developer — Spanco Web Technologies**
-
-* Built Shopify apps using React.js and Polaris
-* Converted legacy codebases into reusable components
-* Integrated APIs and handled real-world UI states
-
----
-
-## 📈 Current Focus
-
-* Building **high-end, visually stunning web apps**
-* Improving **frontend architecture & performance**
-* Exploring **Next.js and advanced UI systems**
-
----
+- Business Analysis
+- SQL
+- Power BI
+- Agile Methodologies
+- Data-Driven Decision Making
 
 ## 📫 Connect With Me
 
-* Email: [bijogeorge9090@gmail.com](mailto:bijogeorge9090@gmail.com)
-* LinkedIn: https://www.linkedin.com/in/bijogeorge1800/
-* GitHub: https://github.com/bijogeorge-arch
+📧 Email: bijogeorge9090@gmail.com
+
+💼 LinkedIn: https://www.linkedin.com/in/bijogeorge1800/
+
+💻 GitHub: https://github.com/bijogeorge-arch
 
 ---
 
-> I don’t just build websites — I focus on creating experiences that feel modern, fast, and clean.
+*"Turning business requirements into practical, data-driven solutions."*
