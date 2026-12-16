@@ -81,12 +81,23 @@ const bijo = {
   <a href="https://github.com/bijogeorge-arch?tab=repositories"><img src="https://img.shields.io/badge/QUEST%20LOG-PROJECTS-F2EADB?style=for-the-badge&logo=react&logoColor=white&labelColor=C8372D" alt="Projects"/></a>
 </p>
 
-<details align="center">
-  <summary><b>🎁 おまけ Omake: a bonus scene (dev joke)</b></summary>
+<br/>
+
+<img src="./assets/h-filler.svg" width="100%" alt="Episode 06: The Filler Episode"/>
+
+<p align="center">
+  <img src="./assets/jokes.svg" width="100%" alt="Manga joke panels: a kōhai asks, the senpai delivers the punchline. Five jokes rotate every few seconds."/>
   <br/>
+  <sub>Stay on this panel. The senpai has five punchlines and no mercy.</sub>
+</p>
+
+<p align="center">
+  <b>🎁 おまけ · Omake: random bonus scene</b>
+  <br/><br/>
   <img src="https://readme-jokes.vercel.app/api?bgColor=F2EADB&textColor=1A1A1E&aColor=2B3A55&qColor=C8372D&borderColor=1A1A1E" alt="Random dev joke"/>
-  <br/><sub>Refresh for another scene.</sub>
-</details>
+  <br/>
+  <sub>A fresh one on every refresh. Some are good. Some are filler. That's anime.</sub>
+</p>
 
 <br/>
 
