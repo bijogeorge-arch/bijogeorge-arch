@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="112" viewBox="0 0 1280 112" role="img" aria-label="Activity">
+  <defs>
+    <linearGradient id="t" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity=".9"/>
+      <stop offset=".45" stop-color="#EC4899" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter','Segoe UI','SF Pro Display',-apple-system,'Helvetica Neue',Arial,sans-serif; }
+    .mono { font-family: 'JetBrains Mono','Fira Code','Cascadia Code',Consolas,Menlo,monospace; }
+    .in { opacity: 0; animation: in .8s cubic-bezier(.2,.8,.2,1) forwards; }
+    .d2 { animation-delay: .15s } .d3 { animation-delay: .3s }
+    @keyframes in { from { opacity: 0; transform: translateX(-12px) } to { opacity: 1; transform: none } }
+    .line { transform-box: fill-box; transform-origin: left; transform: scaleX(0); animation: grow 1.4s .3s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes grow { to { transform: scaleX(1) } }
+    .dot { animation: travel 5s 1.6s ease-in-out infinite; opacity: 0; }
+    @keyframes travel { 0% { transform: translateX(0); opacity: 0 } 10% { opacity: 1 } 80% { opacity: .9 } 100% { transform: translateX(1180px); opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; opacity: 1 !important; transform: none !important; } }
+  </style>
+  <text x="2" y="26" class="mono in" font-size="13" letter-spacing="3" fill="#8B5CF6">04 /</text>
+  <text x="0" y="66" class="sans in d2" font-size="34" font-weight="800" letter-spacing="-1" fill="url(#t)">Activity</text>
+  <text x="2" y="94" class="sans in d3" font-size="15" fill="#8B949E">A snake is eating my contribution graph</text>
+  <rect class="line" x="0" y="109" width="1280" height="2" rx="1" fill="url(#l)"/>
+  <circle class="dot" cx="4" cy="110" r="3" fill="#F5F3FF"/>
+</svg>

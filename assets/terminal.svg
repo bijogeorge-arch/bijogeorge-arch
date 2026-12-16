@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" role="img" aria-label="Animated terminal: npx hire-bijo">
   <style>
-    .bg { fill: #0d1117; }
-    .bar { fill: #161b22; }
+    .bg { fill: #0B0B16; }
+    .bar { fill: #12121C; }
     text { font-family: 'JetBrains Mono','Fira Code',Consolas,Menlo,monospace; font-size: 15px; }
-    .p { fill: #7ee787; } .c { fill: #e6edf3; } .d { fill: #8b949e; }
-    .k { fill: #ff7b72; } .s { fill: #a5d6ff; } .y { fill: #f2cc60; } .m { fill: #d2a8ff; }
+    .p { fill: #A78BFA; } .c { fill: #e6edf3; } .d { fill: #8b949e; }
+    .k { fill: #F472B6; } .s { fill: #22D3EE; } .y { fill: #f2cc60; } .m { fill: #C4B5FD; }
     .line { opacity: 0; animation: show 14s infinite; }
     .l1 { animation-name: s1; } .l2 { animation-name: s2; } .l3 { animation-name: s3; }
     .l4 { animation-name: s4; } .l5 { animation-name: s5; } .l6 { animation-name: s6; }
@@ -19,12 +19,12 @@
     @keyframes s8 { 0%,66% {opacity:0} 67%,92% {opacity:1} 96%,100% {opacity:0} }
     .type { clip-path: inset(0 100% 0 0); animation: typing 14s steps(22) infinite; }
     @keyframes typing { 0% {clip-path: inset(0 100% 0 0)} 10%,92% {clip-path: inset(0 0 0 0)} 96%,100% {clip-path: inset(0 100% 0 0)} }
-    .cursor { animation: blink 1s steps(1) infinite; fill: #7ee787; }
+    .cursor { animation: blink 1s steps(1) infinite; fill: #A78BFA; }
     @keyframes blink { 50% { opacity: 0 } }
     .bar-fill { animation: load 14s infinite; transform-origin: left; transform: scaleX(0); }
     @keyframes load { 0%,37% {transform: scaleX(0)} 45%,92% {transform: scaleX(1)} 100% {transform: scaleX(0)} }
   </style>
-  <rect class="bg" width="820" height="300" rx="12"/>
+  <defs><linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".5" stop-color="#EC4899"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs><rect class="bg" width="820" height="300" rx="12"/>
   <rect class="bar" width="820" height="34" rx="12"/>
   <rect class="bar" y="22" width="820" height="12"/>
   <circle cx="22" cy="17" r="6" fill="#ff5f57"/><circle cx="42" cy="17" r="6" fill="#febc2e"/><circle cx="62" cy="17" r="6" fill="#28c840"/>
@@ -36,10 +36,11 @@
   <text x="24" y="148" class="line l3"><tspan class="k">warn </tspan><tspan class="d">it works on my machine (and now on yours too)</tspan></text>
   <text x="24" y="174" class="line l4"><tspan class="d">Bundling vibes </tspan><tspan class="c">[</tspan></text>
   <rect x="152" y="162" width="300" height="14" rx="3" fill="#21262d" class="line l4"/>
-  <rect x="152" y="162" width="300" height="14" rx="3" fill="#7ee787" class="bar-fill"/>
+  <rect x="152" y="162" width="300" height="14" rx="3" fill="url(#acc)" class="bar-fill"/>
   <text x="462" y="174" class="line l5"><tspan class="c">] </tspan><tspan class="p">100%</tspan></text>
   <text x="24" y="206" class="line l6"><tspan class="p">✔ </tspan><tspan class="c">Built </tspan><tspan class="y">Bijo George</tspan><tspan class="c"> — Front-End Developer</tspan></text>
   <text x="24" y="232" class="line l7"><tspan class="p">✔ </tspan><tspan class="d">0 bugs found </tspan><tspan class="k">(that we know of 👀)</tspan></text>
   <text x="24" y="264" class="line l8"><tspan class="p">➜ </tspan><tspan class="s">~/life </tspan><tspan class="c">ready to ship ✨ </tspan></text>
   <g class="line l8"><rect x="236" y="250" width="9" height="18" class="cursor"/></g>
+  <rect x=".5" y=".5" width="819" height="299" rx="11.5" fill="none" stroke="#FFFFFF" stroke-opacity=".1"/>
 </svg>
