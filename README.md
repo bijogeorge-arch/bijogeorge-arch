@@ -94,7 +94,7 @@ const bijo = {
 <p align="center">
   <b>🎁 おまけ · Omake: random bonus scene</b>
   <br/><br/>
-  <img src="https://readme-jokes.vercel.app/api?bgColor=F2EADB&textColor=1A1A1E&aColor=2B3A55&qColor=C8372D&borderColor=1A1A1E" alt="Random dev joke"/>
+  <img src="https://readme-jokes.vercel.app/api?bgColor=%23F2EADB&textColor=%231A1A1E&aColor=%232B3A55&qColor=%23C8372D&borderColor=%231A1A1E" alt="Random dev joke"/>
   <br/>
   <sub>A fresh one on every refresh. Some are good. Some are filler. That's anime.</sub>
 </p>
