@@ -1,4 +1,4 @@
-﻿<!--
+<!--
   ようこそ, curious one. Every illustration here (sky, manga page, episode cards, つづく)
   is an original hand-written SVG in /assets. No characters were harmed in the making.
 -->
@@ -54,7 +54,7 @@ const bijo = {
 <img src="./assets/h-stats.svg" width="100%" alt="Episode 03: Power Levels"/>
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bijogeorge-arch&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&border_radius=14&bg_color=F2EADB&title_color=C8372D&icon_color=2B3A55&text_color=1A1A1E&border_color=1A1A1E&custom_title=Power%20Level%20%E6%88%A6%E9%97%98%E5%8A%9B" alt="GitHub stats"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=bijogeorge-arch&show_icons=true&hide_rank=true&count_private=true&border_radius=14&bg_color=F2EADB&title_color=C8372D&icon_color=2B3A55&text_color=1A1A1E&border_color=1A1A1E&custom_title=Power%20Level%20%E6%88%A6%E9%97%98%E5%8A%9B" alt="GitHub stats"/>
   <img height="180" src="https://streak-stats.demolab.com?user=bijogeorge-arch&border_radius=14&background=F2EADB&border=1A1A1E&stroke=1A1A1E&ring=C8372D&fire=C8372D&currStreakNum=1A1A1E&sideNums=1A1A1E&currStreakLabel=C8372D&sideLabels=2B3A55&dates=6B6259" alt="Contribution streak"/>
 </p>
 
