@@ -54,7 +54,7 @@ const bijo = {
   </a>
   <br/>
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,expo,androidstudio,figma,git,github,vscode,npm,vercel,postman&perline=10" alt="Tools"/>
+    <img src="https://skillicons.dev/icons?i=nodejs,androidstudio,figma,git,github,vscode,npm,vercel,postman&perline=10" alt="Tools"/>
   </a>
 </p>
 
@@ -63,12 +63,6 @@ const bijo = {
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=bijogeorge-arch&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117" alt="GitHub stats"/>
   <img height="170" src="https://streak-stats.demolab.com?user=bijogeorge-arch&theme=radical&hide_border=true&background=0d1117" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img width="98%" src="https://ghchart.rshah.org/E100FF/bijogeorge-arch" alt="Contribution chart"/>
-  <br/>
-  <sub>My commit rollercoaster 🎢</sub>
 </p>
 
 ## 🐍 Watch the snake eat my contributions
