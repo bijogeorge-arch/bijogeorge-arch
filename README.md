@@ -28,26 +28,9 @@ I'm **Bijo**, a front-end developer who cares a little *too* much about the last
 
 I like to work where **design meets engineering**: design systems, motion, accessibility, and apps that feel just as good on a phone as they do on a 4K monitor.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-**⚡ Right now**
-- Building polished, production UIs at work
-- Shipping cross-platform apps with **React Native + Expo**
-- Collecting micro-interactions like they're Pokémon
-
-</td>
-    <td width="50%" valign="top">
-
-**🌱 Next up**
-- Deeper into animation & gesture systems
-- Design systems that scale without crying
-- Contributing more to open source. Hold me to it.
-
-</td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/now-next.svg" width="100%" alt="Right now: building production UIs, shipping React Native + Expo apps, collecting micro-interactions. Next up: animation and gestures, scalable design systems, more open source."/>
+</p>
 
 ```ts
 const bijo: FrontEndDeveloper = {
